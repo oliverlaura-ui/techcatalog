@@ -14,7 +14,9 @@ export function Layout() {
           </NavLink>
           <nav className="nav-links" aria-label="Navegación principal">
             <NavLink to="/" className="nav-link">Inicio</NavLink>
+            <NavLink to="/faq" className="nav-link">FAQ</NavLink>
             <NavLink to="/catalogo" className="nav-link">Catálogo</NavLink>
+            {user && <NavLink to="/estadisticas" className="nav-link">Estadísticas</NavLink>}
             {isAdmin && <NavLink to="/admin" className="nav-link">Administración</NavLink>}
           </nav>
           <div className="nav-actions">

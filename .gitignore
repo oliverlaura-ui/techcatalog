@@ -1,0 +1,48 @@
+# Dependencies and build output
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+coverage/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PHP and tooling caches
+.phpunit.result.cache
+.php_cs.cache
+.php-cs-fixer.cache
+.vite/
+
+# Database dumps containing local data
+*.sqlite
+*.sqlite3
+*.db
